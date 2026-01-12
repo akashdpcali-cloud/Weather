@@ -1,0 +1,85 @@
+body{
+  background-color: rgb(0, 0, 41);
+  margin: 0px;
+  display: flex;
+  flex-direction: row;
+  color: rgba(255, 255, 255, 0.723);
+}
+.maindiv{
+  background-color: rgb(0, 0, 93);
+  flex:1;
+  max-width: 600px;
+  margin: 0px auto;
+  border-radius: 5px;
+  text-align: center;
+  margin-top: 50px;
+  padding-bottom: 20px;
+}
+h1{
+  background-color: rgb(0, 0, 93);
+  font-size: 70px;
+  margin: 0px;
+  padding: 10px 0px 25px 0px;
+}
+input{
+  border: none;
+  outline: none;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+.cityname{
+  width: 315px;
+  margin: 0px 10px;
+  background-color: rgb(0, 0, 44);
+  color: rgba(255, 255, 255, 0.723);
+}
+.button{
+  padding: 10px 40px;
+  background-color: rgb(0, 0, 156);
+  color: rgba(255, 255, 255, 0.723);
+  font-weight: 600;
+  transition: 0.3s;
+}
+.button:hover{
+  background-color: rgb(0, 0, 112);
+  color: black;
+}
+.weatherinfo{
+  background-color: rgb(0, 0, 93);
+}
+img{
+  width: 100px;
+}
+.temprature{
+  font-size: 60px;
+  margin: 0px 0px 10px 0px;
+}
+.state{
+  font-size:35px;
+  margin: 0px 0px 10px 0px;
+}
+.details{
+  background-color: rgb(0, 0, 93);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 20px;
+  font-size: 25px;
+}
+.details > div{
+  padding: 10px;
+  background-color: rgb(0, 0, 56);
+  color: (255, 255, 255, 0.723);
+  border-radius: 10px;
+  margin: 10px 0px;
+}
+@media (max-width:1000px){
+  form{
+    flex-direction: column;
+  }
+  .cityname, .button{
+    margin-bottom: 10px;
+  }
+}
